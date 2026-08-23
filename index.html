@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz App</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>JavaScript Quiz App</h1>
+    <p class="subtitle">Test your HTML, CSS &amp; JavaScript knowledge!</p>
+    <button id="startBtn" class="btn start-btn">Start Quiz</button>
+    <div id="resultsSection" class="results-section hidden">
+      <h2>Quiz Results</h2>
+
+      <div class="cards">
+        <div class="card score-card">
+          <h3>Score</h3>
+          <p id="scoreValue">0</p>
+        </div>
+
+        <div class="card correct-card">
+          <h3>Correct Answers</h3>
+          <p id="correctValue">0</p>
+        </div>
+
+        <div class="card wrong-card">
+          <h3>Wrong Answers</h3>
+          <p id="wrongValue">0</p>
+        </div>
+      </div>
+
+      <div class="question-numbers">
+        <p><strong>Correct Question Numbers:</strong> <span id="correctNumbers"></span></p>
+        <p><strong>Wrong Question Numbers:</strong> <span id="wrongNumbers"></span></p>
+      </div>
+
+      <button id="restartBtn" class="btn restart-btn">Restart Quiz</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

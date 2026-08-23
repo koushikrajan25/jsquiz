@@ -1,0 +1,153 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  /* Dark blue gradient background */
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+}
+
+.container {
+  width: 100%;
+  max-width: 600px;
+  text-align: center;
+  color: #ffffff;
+}
+
+.container h1 {
+  font-size: 2rem;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: #d0e0f0;
+  margin-bottom: 25px;
+  font-size: 1rem;
+}
+
+.btn {
+  border: none;
+  padding: 14px 32px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.3);
+}
+
+.start-btn {
+  background: linear-gradient(135deg, #ffb703, #fb8500);
+  color: #1c1c1c;
+}
+
+.restart-btn {
+  background: linear-gradient(135deg, #ffb703, #fb8500);
+  color: #1c1c1c;
+  margin-top: 20px;
+}
+
+.results-section {
+  margin-top: 30px;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 25px;
+  border-radius: 16px;
+  backdrop-filter: blur(4px);
+}
+
+.results-section h2 {
+  margin-bottom: 20px;
+}
+
+.hidden {
+  display: none;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.card {
+  background: #ffffff;
+  color: #1c1c1c;
+  flex: 1;
+  min-width: 140px;
+  padding: 20px 10px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.card h3 {
+  font-size: 0.95rem;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.card p {
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.score-card p {
+  color: #2c5364;
+}
+
+.correct-card p {
+  color: #2e7d32;
+}
+
+.wrong-card p {
+  color: #c62828;
+}
+
+.question-numbers {
+  background: #ffffff;
+  color: #1c1c1c;
+  padding: 15px;
+  border-radius: 12px;
+  text-align: left;
+}
+
+.question-numbers p {
+  margin: 8px 0;
+}
+
+#correctNumbers {
+  color: #2e7d32;
+  font-weight: bold;
+}
+
+#wrongNumbers {
+  color: #c62828;
+  font-weight: bold;
+}
+
+@media (max-width: 480px) {
+  .container h1 {
+    font-size: 1.5rem;
+  }
+
+  .cards {
+    flex-direction: column;
+  }
+
+  .btn {
+    width: 100%;
+  }
+}
